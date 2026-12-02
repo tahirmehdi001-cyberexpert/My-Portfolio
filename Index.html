@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tahir Mehdi — CCNA-certified computer science student focused on networking, technical support and cybersecurity.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Tahir Mehdi | Networking & Cybersecurity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d19;--panel:#101a2b;--panel2:#0d1524;--line:rgba(177,195,230,.13);--text:#edf3ff;--muted:#9baac4;--blue:#7c9cff;--cyan:#67d8e8;--gold:#f2c477;--max:1120px;--radius:18px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{font-family:"DM Sans",sans-serif;background:radial-gradient(ellipse at 12% 0%,rgba(76,111,214,.18),transparent 35%),radial-gradient(ellipse at 95% 25%,rgba(52,168,188,.09),transparent 28%),var(--bg);color:var(--text);line-height:1.7}
+    a{color:inherit;text-decoration:none} img{max-width:100%} .wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+    .mono,.eyebrow,.date,.meta{font-family:"DM Mono",monospace}
+    header{position:fixed;z-index:20;inset:0 0 auto;background:rgba(8,13,25,.84);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:800 20px Manrope,sans-serif;letter-spacing:-.7px}.brand span{color:var(--blue)}
+    .navlinks{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:13px;font-weight:600}
+    .navlinks a:hover{color:white}.navlinks .nav-cta{background:#eaf0ff;color:#10182b;padding:10px 17px;border-radius:30px}
+    .menu{display:none;background:transparent;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px;font-size:20px}
+    section{padding:92px 0;border-top:1px solid var(--line)}.hero{padding:160px 0 100px;border:0}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:center}
+    .eyebrow{font-size:11px;letter-spacing:1.7px;text-transform:uppercase;color:var(--cyan);margin-bottom:18px}
+    .availability{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(103,216,232,.24);background:rgba(103,216,232,.07);padding:7px 12px;border-radius:30px;font-size:12px;color:#b8eff5;margin-bottom:24px}
+    .availability:before{content:"";width:7px;height:7px;background:#66d6a2;border-radius:50%;box-shadow:0 0 12px #66d6a2}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.2}h1{font-size:clamp(40px,6vw,68px);letter-spacing:-2.8px;max-width:700px}
+    .gradient{background:linear-gradient(110deg,#91aaff,#6ed9e6);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .role{font-size:17px;color:var(--gold);font-weight:700;margin-top:20px}
+    .intro{max-width:650px;color:var(--muted);font-size:16px;margin-top:16px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:700;font-size:13px;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:linear-gradient(120deg,#7896ff,#5bc6d8);color:#07101e;border:0}.btn:hover{transform:translateY(-2px)}.btn.secondary{background:rgba(255,255,255,.035)}
+    .socials{display:flex;gap:17px;margin-top:25px;color:var(--muted);font-size:13px}.socials a:hover{color:var(--cyan)}
+    .profile-card{position:relative;max-width:310px;margin:auto;padding:14px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.015));border-radius:25px;box-shadow:0 25px 90px rgba(0,0,0,.3)}
+    .profile-photo{aspect-ratio:1/1;border-radius:17px;overflow:hidden;background:linear-gradient(135deg,#1b2b49,#101827);display:grid;place-items:center;color:var(--blue);font:800 64px Manrope}
+    .profile-photo img{width:100%;height:100%;object-fit:cover}
+    .profile-caption{padding:15px 5px 4px}.profile-caption strong{display:block;font:700 16px Manrope}.profile-caption span{font-size:12px;color:var(--muted)}
+    .section-head{margin-bottom:38px}.section-head h2{font-size:clamp(28px,4vw,39px);letter-spacing:-1px}.section-head p{max-width:650px;color:var(--muted);margin-top:12px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel,.card{background:rgba(16,26,43,.76);border:1px solid var(--line);border-radius:var(--radius)}
+    .about-copy{padding:28px}.about-copy p{color:var(--muted);margin-bottom:14px}.about-copy p:last-child{margin:0}
+    .focus-card{padding:28px}.focus-card h3{font-size:18px;margin-bottom:18px}.focus-list{display:grid;gap:13px}.focus-item{display:flex;gap:12px;color:var(--muted);font-size:14px}.focus-item b{color:var(--text)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:23px;transition:.2s}.card:hover{border-color:rgba(124,156,255,.42);transform:translateY(-3px)}
+    .card-icon{font-size:22px;margin-bottom:13px}.card h3{font-size:16px;margin-bottom:9px}.card p{font-size:13px;color:var(--muted)}
+    .cert-card{cursor:pointer;position:relative;min-height:150px}.cert-card:after{content:"VIEW CERTIFICATE ↗";display:block;margin-top:15px;color:var(--cyan);font:10px "DM Mono",monospace;letter-spacing:.8px}.cert-card:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}.cert-status{display:inline-block;margin-top:14px;padding:5px 10px;border-radius:30px;font:11px "DM Mono",monospace;border:1px solid rgba(103,216,232,.24);color:#9de7ed;background:rgba(103,216,232,.07)}
+    .cert-status.planned{color:#bdc8dc;border-color:var(--line);background:rgba(255,255,255,.035)}.cert-status.progress{color:var(--gold);border-color:rgba(242,196,119,.25);background:rgba(242,196,119,.07)}
+    .cert-card .issuer{font-size:11px;color:var(--muted);margin-top:7px}
+    .timeline{border-left:1px solid rgba(124,156,255,.45);margin-left:8px;padding-left:27px;display:grid;gap:26px}
+    .timeline-item{position:relative}.timeline-item:before{content:"";position:absolute;left:-34px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px rgba(124,156,255,.12)}
+    .date{font-size:11px;color:var(--cyan);margin-bottom:7px}.timeline-item h3{font-size:18px}.org{font-size:13px;color:var(--gold);margin:5px 0}.timeline-item p{max-width:760px;color:var(--muted);font-size:14px}
+    .link-inline{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+    .contact{padding:42px;text-align:center;background:linear-gradient(140deg,rgba(83,119,221,.13),rgba(74,190,204,.06));border:1px solid var(--line);border-radius:22px}
+    .contact h2{font-size:clamp(25px,4vw,36px)}.contact p{max-width:570px;margin:13px auto 24px;color:var(--muted)}
+    footer{padding:28px 0;color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .modal{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}
+    .modal-box{width:min(560px,100%);background:#101a2b;border:1px solid var(--line);border-radius:18px;padding:27px;position:relative}.modal-box h3{font-size:23px;margin-bottom:8px}.modal-box p{color:var(--muted);font-size:14px}.cert-image{display:none;width:100%;max-height:65vh;object-fit:contain;margin-top:18px;border-radius:10px;background:#080d19}.cert-image.visible{display:block}.modal-close{position:absolute;right:15px;top:12px;background:none;color:white;border:0;font-size:25px;cursor:pointer}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr;text-align:center}.intro{margin-inline:auto}.actions,.socials{justify-content:center}.profile-card{max-width:250px}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#0d1524;padding:15px 22px 22px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.navlinks a{padding:12px}.menu{display:block}.grid-3{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.hero{padding-top:130px}.grid-3,.about-grid{grid-template-columns:1fr}section{padding:70px 0}.contact{padding:28px 18px}h1{letter-spacing:-1.6px}.socials{flex-wrap:wrap}}
+
+    /* Floating chat widget */
+    .chat-widget{position:fixed;right:24px;bottom:24px;z-index:35;font-family:"DM Sans",sans-serif}
+    .chat-toggle{display:flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:13px 19px;background:linear-gradient(120deg,#7896ff,#5bc6d8);color:#07101e;font-weight:800;font-size:13px;box-shadow:0 12px 35px rgba(0,0,0,.38);cursor:pointer;transition:transform .2s,box-shadow .2s}
+    .chat-toggle:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.48)}
+    .chat-dot{width:9px;height:9px;border-radius:50%;background:#087f68;box-shadow:0 0 0 4px rgba(8,127,104,.13)}
+    .chat-popup{position:absolute;right:0;bottom:66px;width:min(320px,calc(100vw - 36px));padding:21px;background:#101a2b;border:1px solid rgba(177,195,230,.2);border-radius:18px;box-shadow:0 22px 65px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(10px) scale(.98);transform-origin:bottom right;transition:.2s}
+    .chat-popup.open{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+    .chat-popup-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+    .chat-popup h3{font-size:18px}.chat-popup p{font-size:13px;color:var(--muted);margin-bottom:17px}
+    .chat-popup-close{background:transparent;border:0;color:var(--muted);font-size:23px;cursor:pointer;line-height:1}
+    .discord-link{display:flex;justify-content:center;align-items:center;gap:9px;padding:12px 14px;border-radius:10px;background:#5865f2;color:white;font-size:13px;font-weight:800;transition:filter .2s}
+    .discord-link:hover{filter:brightness(1.12)}
+    @media(max-width:600px){.chat-widget{right:15px;bottom:16px}.chat-toggle{padding:12px 16px}.chat-popup{bottom:62px}}
+    @media(prefers-reduced-motion:reduce){.chat-popup,.chat-toggle{transition:none}}
+
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">Tahir<span>Mehdi.</span></a>
+  <div class="navlinks" id="navlinks">
+    <a href="#about">About</a><a href="#skills">Expertise</a><a href="#certifications">Certifications</a><a href="#experience">Experience</a><a href="#contact" class="nav-cta">Contact</a>
+  </div>
+  <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+</nav></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <div class="availability">Open to networking and technical support opportunities</div>
+    <div class="eyebrow">Networking · Technical Support · Cybersecurity</div>
+    <h1>Building reliable networks. <span class="gradient">Securing what matters.</span></h1>
+    <div class="role">Tahir Mehdi — CCNA Certified</div>
+    <p class="intro">ADP Computer Science student with hands-on Cisco networking practice and a growing focus on network security and defensive cybersecurity. I enjoy learning by building labs, troubleshooting network issues and documenting practical work.</p>
+    <div class="actions"><a class="btn primary" href="TahirMehdi.pdf" download>Download CV ↗</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+    <div class="socials">
+      <a href="https://github.com/tahirmehdi001-cyberexpert" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/tahirmehdi18/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://tryhackme.com/p/tahirmehdi001" target="_blank" rel="noopener">TryHackMe ↗</a>
+      <a href="https://discord.com/users/1484987197630316897" target="_blank" rel="noopener">Chat on Discord ↗</a>
+      <a href="https://academy.techbiz-sec.com/" target="_blank" rel="noopener">TechBiz Academy ↗</a>
+    </div>
+  </div>
+  <div class="profile-card">
+    <div class="profile-photo"><img src="My pic.png" alt="Tahir Mehdi" onerror="this.remove();this.parentElement.textContent='TM'"></div>
+    <div class="profile-caption"><strong>Tahir Mehdi</strong><span>Networking & Cybersecurity Enthusiast</span></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">01 / About</div><h2>Strong fundamentals. Practical mindset.</h2><p>A little about my background, learning approach and professional direction.</p></div>
+  <div class="about-grid">
+    <div class="panel about-copy">
+      <p>I am an <b>ADP Computer Science student at the University of Southern Punjab, Multan</b>, interested in computer networks, IT support and cybersecurity.</p>
+      <p>I have passed the <b>Cisco CCNA 200-301 official certification exam</b> and completed practical CCNA training. I continue to strengthen my knowledge through Cisco Packet Tracer labs, network configuration, troubleshooting and technical documentation.</p>
+      <p>My long-term direction is cybersecurity, with particular interest in network security, security monitoring and blue-team operations. I value clear communication, consistent learning and hands-on experience.</p>
+    </div>
+    <div class="panel focus-card">
+      <h3>Current professional focus</h3>
+      <div class="focus-list">
+        <div class="focus-item">◎ <span><b>Networking:</b> VLANs, IPv4 subnetting, routing, switching and troubleshooting</span></div>
+        <div class="focus-item">⌘ <span><b>Tools:</b> Cisco Packet Tracer, Wireshark, Nmap and Linux fundamentals</span></div>
+        <div class="focus-item">▣ <span><b>Cybersecurity:</b> network security, security monitoring and blue-team fundamentals</span></div>
+        <div class="focus-item">✎ <span><b>Professional skills:</b> technical documentation, lab reporting and problem-solving</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">02 / Expertise</div><h2>Areas I’m developing and working in.</h2><p>Practical, student-level capabilities built through coursework, training and lab projects.</p></div>
+  <div class="grid-3">
+    <article class="card"><div class="card-icon">🌐</div><h3>Network Configuration</h3><p>Basic router and switch configuration, VLANs, trunking, IP addressing and routing in lab environments.</p></article>
+    <article class="card"><div class="card-icon">🧰</div><h3>Network Troubleshooting</h3><p>Using Cisco IOS show commands and structured checks to identify and resolve connectivity issues.</p></article>
+    <article class="card"><div class="card-icon">🔐</div><h3>Network Security</h3><p>Learning network hardening, access control concepts and secure network practices.</p></article>
+    <article class="card"><div class="card-icon">📡</div><h3>Network Analysis</h3><p>Introductory packet inspection and network discovery with Wireshark and Nmap in authorized labs.</p></article>
+    <article class="card"><div class="card-icon">🐧</div><h3>Linux Fundamentals</h3><p>Building command-line confidence and familiarity with Linux-based lab environments.</p></article>
+    <article class="card"><div class="card-icon">📄</div><h3>Technical Documentation</h3><p>Preparing clear lab reports, configuration notes, evidence screenshots and project write-ups.</p></article>
+  </div>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">03 / Certifications</div><h2>Credentials & continuous learning.</h2><p>Verified credentials and completed training. Select any credential to view its certificate image.</p></div>
+  <div class="grid-3">
+    <article class="card cert-card" data-image="certificates/Cisco-CCNA-200-301.jpg" data-title="Cisco Certified Network Associate (CCNA)" data-issuer="Cisco" data-date="Official exam passed — 25 November 2026" data-status="Passed" data-desc="Successfully passed the official Cisco CCNA 200-301 certification exam, validating foundational knowledge of network fundamentals, network access, IP connectivity, IP services, security fundamentals and automation."><h3>Cisco CCNA 200-301</h3><div class="issuer">Cisco · Official certification exam</div><span class="cert-status">Official exam passed</span></article>
+    <article class="card cert-card" data-image="certificates/CCNA Training.jpg" data-title="CCNA Networking Training" data-issuer="Corvit Systems Rawalpindi" data-date="28 May 2026" data-status="Completed" data-desc="Practical CCNA training covering routing, switching, IP addressing, VLANs, Cisco IOS CLI and network troubleshooting."><h3>CCNA Networking Training</h3><div class="issuer">Corvit Systems Rawalpindi</div><span class="cert-status">Completed</span></article>
+    <article class="card cert-card" data-image="certificates/Networking Basics.jpg" data-title="Networking Basics" data-issuer="Cisco Networking Academy" data-date="14 February 2026" data-status="Completed" data-desc="Networking fundamentals, devices, connectivity and basic network communication."><h3>Networking Basics</h3><div class="issuer">Cisco Networking Academy</div><span class="cert-status">Completed</span></article>
+    <article class="card cert-card" data-image="certificates/Introduction to Cybersecurity.jpg" data-title="Introduction to Cybersecurity" data-issuer="Cisco Networking Academy" data-date="14 February 2026" data-status="Completed" data-desc="Introductory cybersecurity concepts, common threats, security principles and protecting digital information."><h3>Introduction to Cybersecurity</h3><div class="issuer">Cisco Networking Academy</div><span class="cert-status">Completed</span></article>
+    <article class="card cert-card" data-image="certificates/Python Essentials.jpg" data-title="Python Essentials 1" data-issuer="Cisco Networking Academy" data-date="20 August 2025" data-status="Completed" data-desc="Python fundamentals including variables, data types, conditions, loops and functions."><h3>Python Essentials 1</h3><div class="issuer">Cisco Networking Academy</div><span class="cert-status">Completed</span></article>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">04 / Experience</div><h2>Training & internship experience.</h2><p>Practical learning through structured internships and hands-on networking exercises.</p></div>
+  <div class="timeline">
+    <article class="timeline-item">
+      <div class="date">REMOTE INTERNSHIP · 2026</div>
+      <h3>CCNA Networking Internship</h3>
+      <div class="org">TechBiz Academy · Remote</div>
+      <p>Participating in a remote CCNA networking internship focused on practical Cisco networking concepts, Packet Tracer activities, network configuration, troubleshooting and technical documentation. Internship work includes building and testing network topologies and preparing evidence-based lab reports.</p>
+      <p style="margin-top:9px"><a class="link-inline" href="https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship" target="_blank" rel="noopener">View GitHub Projects ↗</a></p>
+    </article>
+    <article class="timeline-item">
+      <div class="date">1 AUG 2026 — 1 SEP 2026</div>
+      <h3>Network Support / CCNA Intern</h3>
+      <div class="org">Corvit Systems Rawalpindi</div>
+      <p>Completed hands-on networking practice involving Cisco routers and switches, IOS CLI configuration, VLANs, routing, IP addressing and network troubleshooting.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">05 / Projects</div><h2>Learning through practical labs.</h2><p>Selected areas of hands-on work. Visit GitHub for project files, lab reports and updates.</p></div>
+  <div class="grid-3">
+    <article class="card"><div class="card-icon">🖧</div><h3>Cisco Packet Tracer Labs</h3><p>Network topologies, VLANs, trunking, EtherChannel, STP, DHCP, DNS, NAT/PAT and static routing practice.</p></article>
+    <article class="card"><div class="card-icon">🧪</div><h3>Networking Internship Tasks</h3><p>Structured CCNA lab tasks with configuration validation, connectivity tests and documented evidence.</p></article>
+    <article class="card"><div class="card-icon">🛡️</div><h3>Cybersecurity Practice</h3><p>Developing foundational skills through guided security learning, authorized labs and CTF-style exercises.</p></article>
+  </div>
+  <div class="actions"><a class="btn primary" href="https://github.com/tahirmehdi001-cyberexpert" target="_blank" rel="noopener">Explore GitHub Portfolio ↗</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+  <div class="eyebrow">06 / Contact</div><h2>Let’s connect.</h2>
+  <p>I’m interested in networking, NOC, IT support and cybersecurity learning opportunities, as well as collaborative technical projects.</p>
+  <div class="actions" style="justify-content:center"><a class="btn primary" href="mailto:tahirmehdi001@gmail.com">Email Tahir</a><a class="btn secondary" href="https://www.linkedin.com/in/tahirmehdi18/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="btn secondary" href="https://discord.com/users/1484987197630316897" target="_blank" rel="noopener">Chat on Discord ↗</a></div>
+</div></div></section>
+</main>
+
+<div class="modal" id="certModal" aria-hidden="true"><div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="eyebrow">Credential details</div><h3 id="modalTitle"></h3><p id="modalIssuer"></p><p id="modalDate" style="margin-top:10px"></p><p id="modalStatus" style="margin-top:6px"></p><p id="modalDesc" style="margin-top:14px"></p><img id="modalCertificate" class="cert-image" alt="Certificate image">
+</div></div>
+
+
+<div class="chat-widget">
+  <div class="chat-popup" id="chatPopup" role="dialog" aria-label="Chat with Tahir" aria-hidden="true">
+    <div class="chat-popup-head"><h3>Let’s connect</h3><button class="chat-popup-close" id="chatClose" aria-label="Close chat popup">×</button></div>
+    <p>Have a question or want to discuss networking, technical support, or cybersecurity? Connect with me on Discord.</p>
+    <a class="discord-link" href="https://discord.com/users/1484987197630316897" target="_blank" rel="noopener">✦ Chat on Discord ↗</a>
+  </div>
+  <button class="chat-toggle" id="chatToggle" aria-expanded="false" aria-controls="chatPopup"><span class="chat-dot"></span> Chat with me</button>
+</div>
+
+<footer><div class="wrap"><span>© 2026 Tahir Mehdi. All rights reserved.</span><span class="mono">Designed for clarity · Built with HTML, CSS & JavaScript</span></div></footer>
+
+<script>
+
+  const chatToggle = document.getElementById('chatToggle');
+  const chatPopup = document.getElementById('chatPopup');
+  const chatClose = document.getElementById('chatClose');
+  const setChatOpen = (open) => {
+    chatPopup.classList.toggle('open', open);
+    chatPopup.setAttribute('aria-hidden', String(!open));
+    chatToggle.setAttribute('aria-expanded', String(open));
+  };
+  chatToggle.addEventListener('click', () => setChatOpen(!chatPopup.classList.contains('open')));
+  chatClose.addEventListener('click', () => { setChatOpen(false); chatToggle.focus(); });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') setChatOpen(false); });
+
+  const menu = document.getElementById('menu');
+  const nav = document.getElementById('navlinks');
+  menu.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menu.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open'); menu.setAttribute('aria-expanded','false');
+  }));
+
+  const modal = document.getElementById('certModal');
+  const closeModal = () => { modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); const img=document.getElementById('modalCertificate'); img.removeAttribute('src'); img.classList.remove('visible'); };
+  document.querySelectorAll('.cert-card').forEach(card => {
+    card.tabIndex = 0; card.setAttribute('role','button');
+    const show = () => {
+      document.getElementById('modalTitle').textContent = card.dataset.title;
+      document.getElementById('modalIssuer').textContent = 'Issuer: ' + card.dataset.issuer;
+      document.getElementById('modalDate').textContent = 'Date: ' + card.dataset.date;
+      document.getElementById('modalStatus').textContent = 'Status: ' + card.dataset.status;
+      document.getElementById('modalDesc').textContent = card.dataset.desc;
+      const certImg = document.getElementById('modalCertificate');
+      certImg.classList.remove('visible'); certImg.removeAttribute('src');
+      certImg.onerror = () => { certImg.classList.remove('visible'); document.getElementById('modalDesc').textContent = card.dataset.desc + ' — Add the JPG at: ' + card.dataset.image; };
+      certImg.onload = () => certImg.classList.add('visible');
+      certImg.src = card.dataset.image;
+      modal.classList.add('open'); modal.setAttribute('aria-hidden','false');
+      document.getElementById('modalClose').focus();
+    };
+    card.addEventListener('click', show);
+    card.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){e.preventDefault();show();} });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', e => { if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
